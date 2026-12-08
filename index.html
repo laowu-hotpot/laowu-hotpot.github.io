@@ -2,8 +2,19 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
+<base href="/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>老吳商行火鍋</title>
+<meta name="description" content="老吳商行火鍋，傳承福建古早味手炒沙茶，用海味與十八種中藥材調味；每日現熬職人湯底、當天現切嚴選肉品，自助吧無限取用。門市位於桃園藝文特區、青埔，中壢、高雄即將開幕。">
+<link rel="canonical" href="https://laowu-hotpot.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="老吳商行火鍋">
+<meta property="og:title" content="老吳商行火鍋｜手炒沙茶・職人湯底・嚴選肉品">
+<meta property="og:description" content="傳承福建古早味手炒沙茶，每日現熬湯底、當天現切肉品。桃園藝文、青埔門市營業中。">
+<meta property="og:image" content="https://laowu-hotpot.github.io/img/hero-prod.jpg">
+<meta property="og:url" content="https://laowu-hotpot.github.io/">
+<meta property="og:locale" content="zh_TW">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Restaurant","name":"老吳商行火鍋 藝文店","servesCuisine":["火鍋","沙茶火鍋"],"telephone":"+886-3-358-9919","address":{"@type":"PostalAddress","streetAddress":"藝文一街80號2樓","addressLocality":"桃園區","addressRegion":"桃園市","addressCountry":"TW"},"url":"https://laowu-hotpot.github.io/","image":"https://laowu-hotpot.github.io/img/hero-prod.jpg","acceptsReservations":"https://inline.app/booking/-M_ZS0oBKNtvERX48L6v:inline-live-2?language=zh-tw","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"11:30","closes":"15:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"17:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"11:30","closes":"22:00"}]},{"@type":"Restaurant","name":"老吳商行火鍋 青埔店","servesCuisine":["火鍋","沙茶火鍋"],"telephone":"+886-3-287-7151","address":{"@type":"PostalAddress","streetAddress":"領航北路三段213號","addressLocality":"大園區","addressRegion":"桃園市","addressCountry":"TW"},"url":"https://laowu-hotpot.github.io/","image":"https://laowu-hotpot.github.io/img/hero-prod.jpg","acceptsReservations":"https://inline.app/booking/-M_ZS0oBKNtvERX48L6v:inline-live-2?language=zh-tw","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"11:30","closes":"15:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"17:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"11:30","closes":"22:00"}]}]}</script>
+<title>老吳商行火鍋｜手炒沙茶・職人湯底・嚴選肉品｜桃園藝文、青埔</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;900&family=Noto+Sans+TC:wght@300;400;500;700&family=Archivo+Black&family=Pinyon+Script&display=swap" rel="stylesheet">
@@ -1239,7 +1250,7 @@ relink();
 const navs=[...document.querySelectorAll('header nav .nv>a')],pages=[...document.querySelectorAll('main>[data-page]')];
 const route=(hh)=>{let h=typeof hh==='string'?hh:'';if(typeof hh!=='string'){try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(!h){const sg=location.pathname.split('/').filter(Boolean).pop()||'';if(ID[sg])h=sg}}
  {const go=SL[h]||(ID[h]?h:'');if(go&&location.hash){try{history.replaceState(null,'',new URL(go,location.href.split('#')[0]).pathname)}catch(e){}}}
- let el=h?document.getElementById(ID[h]||h):null,ps=el&&el.closest('[data-page]');const pg=ps?ps.dataset.page:'home';if(el&&el.tagName==='DETAILS')el.open=true;
+ let el=h?document.getElementById(ID[h]||h):null,ps=el&&el.closest('[data-page]');const pg=ps?ps.dataset.page:'home';{const PT={news:'最新消息',menus:'菜單',info:'門市與聯絡',reviews:'顧客好評',faq:'常見問題',academy:'老吳小學堂',en:'English',sitemap:'網站地圖'};try{document.title=(PT[pg]?PT[pg]+'｜':'')+'老吳商行火鍋'}catch(e){}}if(el&&el.tagName==='DETAILS')el.open=true;
  pages.forEach(s=>{s.hidden=s.dataset.page!==pg});
  const act=SL[pg]||pg;navs.forEach(a=>a.classList.toggle('on',a.getAttribute('href')===act));
  const first=pages.find(s=>s.dataset.page===pg);
@@ -1276,7 +1287,7 @@ addEventListener('popstate',()=>route());
  res.addEventListener('click',e=>{if(e.target.closest('a'))close()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!pnl.hidden)close()});
 }
-document.addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(!a){const b=e.target.closest('a[href^="#"]');if(!b)return;const id=b.getAttribute('href').slice(1);if(!id)return;e.preventDefault();route(id);return}const s=a.dataset.go;e.preventDefault();try{const u=new URL(s,location.href.split('#')[0]);if(u.pathname!==location.pathname)history.pushState(null,'',u.pathname)}catch(err){}route(s)});
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(!a){const b=e.target.closest('a[href^="#"]');if(!b)return;const id=b.getAttribute('href').slice(1);if(!id)return;e.preventDefault();route(id);return}const s=a.dataset.go;e.preventDefault();try{const u=new URL(s,document.baseURI.split('#')[0]);if(u.pathname!==location.pathname)history.pushState(null,'',u.pathname)}catch(err){}route(s)});
 const stores=[
  {n:'藝文店',s:'',h:[['平日','11:30–15:00、17:00–22:00'],['假日','11:30–22:00']],a:'桃園市桃園區藝文一街80號2樓',t:'03-358-9919',p:'可停桃園藝文展演中心停車場'},
  {n:'青埔店',s:'',h:[['平日','11:30–15:00、17:00–22:00'],['假日','11:30–22:00']],a:'桃園市大園區領航北路三段213號',t:'03-287-7151',p:'旁邊有付費停車場（無特約）'},
