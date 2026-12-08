@@ -897,12 +897,40 @@ footer .seal{color:var(--brass);border-color:var(--brass)}
 .g-prize[data-th=ny] .gp-tk .g-btn{background:#1c2656;color:#f6e4b4;border-color:#e0c27e}
 .g-prize[data-th=ny] .gp-cut::before,.g-prize[data-th=ny] .gp-cut::after{background:#10173a}
 @media (prefers-reduced-motion:reduce){.g-card .lid2,.g-card .stm2 path,.g-card .flm path,.g-card .ifl,.g-card .np .nj,.g-card .np .nsh,.g-card .np .nlid,.g-card .np .neye,.g-card .efl,.g-card .fw,.g-card .ipop.pop,.g-card .eb.burst{animation:none!important}.g-card .np.pop .nlid{display:none}.g-card .np.pop .fhap{opacity:1}.g-card .np.pop .fnorm{opacity:0}}
+/* mobile hamburger menu */
+.mnu-btn{display:none;flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink);place-items:center;cursor:pointer;padding:0}
+.mnu-btn svg{width:20px;height:20px;overflow:visible}
+.mnu-btn path{transition:transform .2s,opacity .2s;transform-box:fill-box;transform-origin:center}
+.mnu-btn:hover,.mnu-btn[aria-expanded=true]{border-color:var(--brass);color:var(--gold)}
+header.mopen .mnu-btn .l1{transform:translateY(6px) rotate(45deg)}
+header.mopen .mnu-btn .l2{opacity:0}
+header.mopen .mnu-btn .l3{transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:860px){
+ .mnu-btn{display:grid}
+ .hd{flex-wrap:nowrap;padding-bottom:10px}
+ header nav{display:none;position:absolute;top:100%;left:0;right:0;order:0;width:auto;margin:0;flex-direction:column;flex-wrap:nowrap;gap:0;overflow:auto;max-height:calc(100svh - 72px);padding:6px max(5vw,16px) 18px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.14)}
+ header.mopen nav{display:flex}
+ header nav .nv{display:block}
+ header nav .nv>a{display:block;padding:15px 8px;font-size:17px;border-bottom:1px solid var(--line);border-radius:0}
+ header nav .nv:last-child>a{border-bottom:0}
+}
+@media (max-width:420px){
+ .hd{gap:8px}
+ .brand{gap:8px}.brand b{font-size:18px}
+ .hd>.btn.solid{padding:0 14px;min-height:42px;font-size:14px}
+ .srch-btn,.mnu-btn{width:40px;height:40px}
+}
+.brand b,.hd>.btn.solid{white-space:nowrap}
+@media (max-width:380px){
+ .brand b{font-size:16px}.brand .seal{width:38px;height:38px;font-size:13px}
+ .hd>.btn.solid{padding:0 11px;font-size:13px;min-height:40px}
+}
 </style>
 </head>
 <body>
 <header><div class="hd">
  <a class="brand" href="#home" aria-label="老吳商行 回到頂端"><span class="seal" aria-hidden="true"><span>老</span><span>商</span><span>吳</span><span>行</span></span><b>老吳商行</b></a>
- <nav aria-label="主選單">
+ <nav aria-label="主選單" id="main-nav">
   <div class="nv"><a href="#home">首頁</a><div class="sub"><a href="#notice">公告</a><a href="#latest">最新消息</a><a href="#about">品牌故事</a><a href="#lore">老吳的講究</a><a href="#join">加入會員</a></div></div>
   <div class="nv"><a href="#news">最新消息</a><div class="sub"><a href="#news-list">活動優惠</a><a href="#greet">節日賀卡</a></div></div>
   <div class="nv"><a href="#menus">菜單</a><div class="sub"><a href="#menus">菜單總覽</a><a href="#menus" data-menu="1">計費方式・單點</a><a href="#menus" data-menu="2">嚴選肉品</a><a href="#menus" data-menu="3">海味・湯底</a><a href="#menu-feat">招牌特色</a><a href="#treats">老吳手作人氣小點</a></div></div>
@@ -914,6 +942,7 @@ footer .seal{color:var(--brass);border-color:var(--brass)}
  </nav>
  <button type="button" class="srch-btn" id="srch-btn" aria-label="搜尋" aria-expanded="false" aria-controls="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
  <a class="btn solid" href="https://inline.app/booking/-M_ZS0oBKNtvERX48L6v:inline-live-2?language=zh-tw" target="_blank" rel="noopener">線上訂位</a>
+ <button type="button" class="mnu-btn" id="mnu-btn" aria-label="開啟選單" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 6h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 18h16"/></svg></button>
 </div>
 <div class="srch" id="srch" hidden><div class="srch-in">
  <input id="srch-q" type="search" placeholder="搜尋：沙茶、停車、營業時間、和牛…" autocomplete="off" aria-label="搜尋網站內容">
@@ -1695,6 +1724,16 @@ draw();
 let dropped=false;const startDrop=()=>{if(dropped)return;dropped=true;if(th!=='xmas'||won()){drop='done';return}drop='fall';draw();drop='done'};
 try{const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();startDrop()}},{threshold:.35});io.observe(card)}catch(e){drop='done';draw()}
 }
+</script>
+<script>
+(()=>{const hd=document.querySelector('header'),b=document.getElementById('mnu-btn'),nv=document.getElementById('main-nav');if(!hd||!b||!nv)return;
+const set=o=>{hd.classList.toggle('mopen',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'關閉選單':'開啟選單')};
+b.addEventListener('click',e=>{e.stopPropagation();set(!hd.classList.contains('mopen'))});
+nv.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+document.addEventListener('click',e=>{if(hd.classList.contains('mopen')&&!hd.contains(e.target))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contains('mopen')){set(false);b.focus()}});
+addEventListener('resize',()=>{if(innerWidth>860)set(false)});
+addEventListener('popstate',()=>set(false));addEventListener('hashchange',()=>set(false));})();
 </script>
 </body>
 </html>
