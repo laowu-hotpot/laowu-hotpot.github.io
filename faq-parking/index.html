@@ -4,6 +4,7 @@
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BLMWV1EF76"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-BLMWV1EF76');</script>
+<script>document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a||!window.gtag)return;var h=a.href||'',n=null;if(/inline\.app/.test(h))n='reservation_click';else if(/line\.me|lin\.ee/.test(h))n='line_click';else if(/^tel:/.test(h))n='phone_click';else if(/google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps/.test(h))n='map_click';else if(/instagram\.com/.test(h))n='instagram_click';else if(/facebook\.com/.test(h))n='facebook_click';if(n)gtag('event',n,{link_url:h.split('?')[0],link_text:(a.innerText||'').trim().slice(0,50),page_path:location.pathname});},true);</script>
 <meta charset="utf-8">
 <base href="/">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
