@@ -1263,8 +1263,32 @@ if(!s.querySelector('.nt-list li'))s.style.setProperty('display','none','importa
    <li><b>03</b><span><strong>自助吧無限取用</strong>火鍋料、蔬菜、附餐、飲品、冰品</span></li>
   </ol>
   <nav class="mx-nav" aria-label="菜單分類">
-   <a href="#mx-meat" data-mx>肉品套餐</a><a href="#mx-sea" data-mx>海鮮套餐</a><a href="#mx-soup" data-mx>職人湯底</a><a href="#mx-ala" data-mx>單點</a><a href="#mx-rule" data-mx>計費須知</a>
+   <a href="#mx-rule" data-mx>計費須知</a><a href="#mx-soup" data-mx>職人湯底</a><a href="#mx-meat" data-mx>肉品套餐</a><a href="#mx-sea" data-mx>海鮮套餐</a><a href="#mx-ala" data-mx>單點</a>
   </nav>
+
+  <section class="mx-sec" id="mx-rule" aria-labelledby="mx-rule-h">
+   <header class="mx-hd"><h3 id="mx-rule-h">計費方式・用餐須知</h3><p>Before you dine</p></header>
+   <div class="mx-2 mx-rules">
+    <dl class="mx-fee">
+     <div><dt>身高 140 公分（含）以上</dt><dd>每人低消一份套餐</dd></div>
+     <div><dt>身高 90–139 公分</dt><dd>每人 $150 自助吧費用</dd></div>
+     <div><dt>身高 89 公分（含）以下</dt><dd>不另收費</dd></div>
+    </dl>
+    <ul class="mx-tips">
+     <li>用餐時間 90 分鐘；未客滿時可用餐至營業時間結束</li>
+     <li>內用酌收 10% 清潔服務費</li>
+     <li>湯底與無限取用品項不提供打包</li>
+     <li>雞蛋請煮熟後食用，切勿生食</li>
+     <li>有過敏原顧慮，點餐時請先告知服務人員</li>
+     <li>價格以新台幣計；圖片僅供參考，以現場供應為主</li>
+    </ul>
+   </div>
+  </section>
+
+  <section class="mx-sec" id="mx-soup" aria-labelledby="mx-soup-h">
+   <header class="mx-hd"><h3 id="mx-soup-h">職人湯底</h3><p>Hotpot · 數小時慢熬，淬鍊醇厚風味</p></header>
+   <ul class="mx-soups"><li class="mx-row mx-soup"><span class="mx-n">小火慢煮大骨湯</span><span class="mx-p">19</span></li><li class="mx-row mx-soup"><span class="mx-n">日式特調壽喜燒</span><span class="mx-p">49</span></li><li class="mx-row mx-soup"><span class="mx-n">胡椒豬肚湯</span><span class="mx-p">59</span><small>新</small></li><li class="mx-row mx-soup hl"><span class="mx-n">老吳手炒沙茶湯</span><span class="mx-p">69</span><small class="sig">招牌・含海鮮、花生</small></li><li class="mx-row mx-soup"><span class="mx-n">泰式酸辣湯<span class="chili" aria-label="辣">辣</span></span><span class="mx-p">69</span><small>新</small></li><li class="mx-row mx-soup"><span class="mx-n">酸湯番茄鍋</span><span class="mx-p">79</span></li><li class="mx-row mx-soup"><span class="mx-n">酸辣金湯<span class="chili" aria-label="辣">辣</span></span><span class="mx-p">79</span></li><li class="mx-row mx-soup"><span class="mx-n">中式川香麻辣湯<span class="chili" aria-label="辣">辣</span></span><span class="mx-p">89</span><small>含牛油</small></li><li class="mx-row mx-soup"><span class="mx-n">台式剝皮辣椒雞</span><span class="mx-p">99</span></li><li class="mx-row mx-soup"><span class="mx-n">台式蒜頭蛤蜊雞</span><span class="mx-p">99</span></li></ul>
+  </section>
 
   <section class="mx-sec" id="mx-meat" aria-labelledby="mx-meat-h">
    <header class="mx-hd"><h3 id="mx-meat-h">嚴選肉品套餐</h3><p>Meat · 每一片，都是極致鮮度</p></header>
@@ -1295,36 +1319,12 @@ if(!s.querySelector('.nt-list li'))s.style.setProperty('display','none','importa
    </div>
   </section>
 
-  <section class="mx-sec" id="mx-soup" aria-labelledby="mx-soup-h">
-   <header class="mx-hd"><h3 id="mx-soup-h">職人湯底</h3><p>Hotpot · 數小時慢熬，淬鍊醇厚風味</p></header>
-   <ul class="mx-soups"><li class="mx-row mx-soup"><span class="mx-n">小火慢煮大骨湯</span><span class="mx-p">19</span></li><li class="mx-row mx-soup"><span class="mx-n">日式特調壽喜燒</span><span class="mx-p">49</span></li><li class="mx-row mx-soup"><span class="mx-n">胡椒豬肚湯</span><span class="mx-p">59</span><small>新</small></li><li class="mx-row mx-soup hl"><span class="mx-n">老吳手炒沙茶湯</span><span class="mx-p">69</span><small class="sig">招牌・含海鮮、花生</small></li><li class="mx-row mx-soup"><span class="mx-n">泰式酸辣湯<span class="chili" aria-label="辣">辣</span></span><span class="mx-p">69</span><small>新</small></li><li class="mx-row mx-soup"><span class="mx-n">酸湯番茄鍋</span><span class="mx-p">79</span></li><li class="mx-row mx-soup"><span class="mx-n">酸辣金湯<span class="chili" aria-label="辣">辣</span></span><span class="mx-p">79</span></li><li class="mx-row mx-soup"><span class="mx-n">中式川香麻辣湯<span class="chili" aria-label="辣">辣</span></span><span class="mx-p">89</span><small>含牛油</small></li><li class="mx-row mx-soup"><span class="mx-n">台式剝皮辣椒雞</span><span class="mx-p">99</span></li><li class="mx-row mx-soup"><span class="mx-n">台式蒜頭蛤蜊雞</span><span class="mx-p">99</span></li></ul>
-  </section>
-
   <section class="mx-sec" id="mx-ala" aria-labelledby="mx-ala-h">
    <header class="mx-hd"><h3 id="mx-ala-h">單點美饌</h3><p>Fine Sides · 想多吃一點，隨時加點</p></header>
    <div class="mx-3">
     <div><h4>單點肉品 <small>均為 100 克</small></h4><ul class="mx-list"><li class="mx-row"><span class="mx-n">在地雞腿肉</span><i aria-hidden="true"></i><span class="mx-p">89</span></li><li class="mx-row"><span class="mx-n">在地豬腹脇</span><i aria-hidden="true"></i><span class="mx-p">129</span></li><li class="mx-row"><span class="mx-n">在地豬梅花</span><i aria-hidden="true"></i><span class="mx-p">129</span></li><li class="mx-row"><span class="mx-n">在地豬霜降</span><i aria-hidden="true"></i><span class="mx-p">139</span></li><li class="mx-row"><span class="mx-n">松阪豬</span><i aria-hidden="true"></i><span class="mx-p">149</span></li><li class="mx-row"><span class="mx-n">小羔羊肩</span><i aria-hidden="true"></i><span class="mx-p">139</span></li><li class="mx-row"><span class="mx-n">美國牛胸腹</span><i aria-hidden="true"></i><span class="mx-p">129</span></li><li class="mx-row"><span class="mx-n">美國特選牛胸腹</span><i aria-hidden="true"></i><span class="mx-p">139</span></li><li class="mx-row"><span class="mx-n">美國熟成牛板腱</span><i aria-hidden="true"></i><span class="mx-p">159</span></li><li class="mx-row"><span class="mx-n">美國熟成牛背肩</span><i aria-hidden="true"></i><span class="mx-p">159</span></li><li class="mx-row"><span class="mx-n">澳洲 M9 和牛寶拉</span><i aria-hidden="true"></i><span class="mx-p">189</span></li><li class="mx-row"><span class="mx-n">美國熟成牛翼板</span><i aria-hidden="true"></i><span class="mx-p">199</span></li><li class="mx-row"><span class="mx-n">美國熟成牛小排</span><i aria-hidden="true"></i><span class="mx-p">239</span></li><li class="mx-row"><span class="mx-n">日本 A5 和牛霜降</span><i aria-hidden="true"></i><span class="mx-p">399</span></li></ul></div>
     <div><h4>單點海鮮</h4><ul class="mx-list"><li class="mx-row"><span class="mx-n">鯛魚</span><i aria-hidden="true"></i><span class="mx-p">89</span></li><li class="mx-row"><span class="mx-n">鱸魚</span><i aria-hidden="true"></i><span class="mx-p">89</span></li><li class="mx-row"><span class="mx-n">巴沙魚</span><i aria-hidden="true"></i><span class="mx-p">89</span></li><li class="mx-row"><span class="mx-n">鮭魚</span><i aria-hidden="true"></i><span class="mx-p">129</span></li><li class="mx-row"><span class="mx-n">東石文蛤</span><i aria-hidden="true"></i><span class="mx-p">99</span></li><li class="mx-row"><span class="mx-n">帆立貝</span><i aria-hidden="true"></i><span class="mx-p">129</span></li><li class="mx-row"><span class="mx-n">草蝦</span><i aria-hidden="true"></i><span class="mx-p">179</span></li><li class="mx-row"><span class="mx-n">白蝦</span><i aria-hidden="true"></i><span class="mx-p">169</span></li><li class="mx-row"><span class="mx-n">生食級干貝</span><i aria-hidden="true"></i><span class="mx-p">229</span></li></ul></div>
     <div><h4>單點小品 <small>職人手作鍋料</small></h4><ul class="mx-list"><li class="mx-row"><span class="mx-n">手工蛋餃</span><i aria-hidden="true"></i><span class="mx-p">68</span></li><li class="mx-row"><span class="mx-n">三記魚餃</span><i aria-hidden="true"></i><span class="mx-p">68</span></li><li class="mx-row"><span class="mx-n">府城魚冊</span><i aria-hidden="true"></i><span class="mx-p">65</span></li><li class="mx-row"><span class="mx-n">響鈴捲</span><i aria-hidden="true"></i><span class="mx-p">75</span></li><li class="mx-row"><span class="mx-n">蝦仁滑</span><i aria-hidden="true"></i><span class="mx-p">80</span></li><li class="mx-row"><span class="mx-n">雞蛋</span><i aria-hidden="true"></i><span class="mx-p">15</span></li></ul></div>
-   </div>
-  </section>
-
-  <section class="mx-sec" id="mx-rule" aria-labelledby="mx-rule-h">
-   <header class="mx-hd"><h3 id="mx-rule-h">計費方式・用餐須知</h3><p>Before you dine</p></header>
-   <div class="mx-2 mx-rules">
-    <dl class="mx-fee">
-     <div><dt>身高 140 公分（含）以上</dt><dd>每人低消一份套餐</dd></div>
-     <div><dt>身高 90–139 公分</dt><dd>每人 $150 自助吧費用</dd></div>
-     <div><dt>身高 89 公分（含）以下</dt><dd>不另收費</dd></div>
-    </dl>
-    <ul class="mx-tips">
-     <li>用餐時間 90 分鐘；未客滿時可用餐至營業時間結束</li>
-     <li>內用酌收 10% 清潔服務費</li>
-     <li>湯底與無限取用品項不提供打包</li>
-     <li>雞蛋請煮熟後食用，切勿生食</li>
-     <li>有過敏原顧慮，點餐時請先告知服務人員</li>
-     <li>價格以新台幣計；圖片僅供參考，以現場供應為主</li>
-    </ul>
    </div>
   </section>
   <p class="mx-foot"><a class="btn solid" href="https://inline.app/booking/-M_ZS0oBKNtvERX48L6v:inline-live-2?language=zh-tw" target="_blank" rel="noopener">線上訂位</a><span>價格依 2026 年 11 月菜單整理，以門市現場公告為準。</span></p>
