@@ -1163,10 +1163,15 @@ footer .fdir .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(4,m
 <section class="notice" id="notice" data-page="home" aria-labelledby="notice-h"><div class="wrap ntw">
  <h2 id="notice-h" class="nt-h"><span>公告</span><small>Notice</small></h2>
  <ul class="nt-list">
-  <li><time datetime="2026-12-15">12/15（二）、12/16（三）</time><span>員工旅遊，全店公休兩天</span></li>
-  <li><time datetime="2027-02-05">除夕至初三　2/5（五）– 2/8（一）</time><span>春節公休，初四 2/9（二）起恢復營業</span></li>
+  <li data-until="2027-02-08"><time datetime="2027-02-05">除夕至初三　2/5（五）– 2/8（一）</time><span>春節公休，初四 2/9（二）起恢復營業</span></li>
  </ul>
 </div></section>
+<script>
+/* 公告到期自動隱藏：每則 <li> 加 data-until="YYYY-MM-DD"（最後一天，台北時間），過了就不顯示；全部到期整區隱藏 */
+(()=>{const s=document.currentScript.previousElementSibling,d=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei'}).format(new Date());
+s.querySelectorAll('li[data-until]').forEach(li=>{if(d>li.dataset.until)li.remove()});
+if(!s.querySelector('.nt-list li'))s.style.setProperty('display','none','important');})();
+</script>
 
 
 
