@@ -10,7 +10,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#faf8f1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1a15" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect x=%272%27 y=%272%27 width=%2760%27 height=%2760%27 rx=%2712%27 fill=%27%231f3a2e%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27 fill=%27%23e3c98a%27 font-family=%27serif%27%3E%E5%90%B3%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="description" content="老吳商行火鍋，傳承福建古早味手炒沙茶，用海味與十八種中藥材調味；每日現熬職人湯底、當天現切嚴選肉品，自助吧無限取用。門市位於桃園藝文特區、青埔，中壢、高雄即將開幕。">
 <link rel="canonical" href="https://laowu-hotpot.github.io/reviews/">
 <meta property="og:type" content="website">
@@ -1596,9 +1596,9 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(
 const stores=[
  {n:'藝文店',s:'',h:[['平日','11:30–15:00、17:00–22:00'],['假日','11:30–22:00']],a:'桃園市桃園區藝文一街80號2樓',t:'03-358-9919',p:'可停桃園藝文展演中心停車場'},
  {n:'青埔店',s:'',h:[['平日','11:30–15:00、17:00–22:00'],['假日','11:30–22:00']],a:'桃園市大園區領航北路三段213號',t:'03-287-7151',p:'旁邊有付費停車場（無特約）'},
- {n:'中壢店',s:'籌備中',h:[['每日','11:00–凌晨 02:00']],a:'桃園市中壢區新興路194巷30號1樓',t:'03-458-0828',p:'機車可停門口；汽車附近有付費停車場（無特約）'},
+ {n:'中壢店',s:'籌備中',h:[['每日','11:00–凌晨 02:00']],a:'桃園市中壢區新興路194巷30號1樓',t:'',p:'機車可停門口；汽車附近有付費停車場（無特約）'},
  {n:'高雄店',s:'籌備中',h:[['平日','11:30–15:00、17:00–22:00'],['假日','11:30–22:00']],a:'高雄市鼓山區龍子里裕誠路1950號',t:'',p:''}];
-document.getElementById('stores').innerHTML=stores.map((s,i)=>`<div class="store"><h3>${s.n}${s.s?` <small>（${s.s}）</small>`:''}</h3><p class="stt" data-st="${i}"></p>${s.t?`<a class="num" href="tel:${s.t.replace(/-/g,'')}">${s.t}</a>`:`<span class="num tbd">電話即將公布</span>`}<dl>${s.h.map(([d,v])=>`<dt>${d}</dt><dd>${v}</dd>`).join('')}<dt>地址</dt><dd>${s.a}</dd>${s.p?`<dt>停車</dt><dd>${s.p}</dd>`:''}</dl><div class="sact">${s.t&&!s.s?`<a href="tel:${s.t.replace(/-/g,'')}">撥打電話</a>`:''}<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('老吳商行 '+s.a)}" target="_blank" rel="noopener">導航</a>${s.s?'':`<a class="pri" href="https://inline.app/booking/-M_ZS0oBKNtvERX48L6v:inline-live-2?language=zh-tw" target="_blank" rel="noopener">線上訂位</a>`}</div></div>`).join('');
+document.getElementById('stores').innerHTML=stores.map((s,i)=>`<div class="store"><h3>${s.n}${s.s?` <small>（${s.s}）</small>`:''}</h3><p class="stt" data-st="${i}"></p>${s.t?`<a class="num" href="tel:${s.t.replace(/-/g,'')}">${s.t}</a>`:`<span class="num tbd">電話開通後公告</span>`}<dl>${s.h.map(([d,v])=>`<dt>${d}</dt><dd>${v}</dd>`).join('')}<dt>地址</dt><dd>${s.a}</dd>${s.p?`<dt>停車</dt><dd>${s.p}</dd>`:''}</dl><div class="sact">${s.t&&!s.s?`<a href="tel:${s.t.replace(/-/g,'')}">撥打電話</a>`:''}<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('老吳商行 '+s.a)}" target="_blank" rel="noopener">導航</a>${s.s?'':`<a class="pri" href="https://inline.app/booking/-M_ZS0oBKNtvERX48L6v:inline-live-2?language=zh-tw" target="_blank" rel="noopener">線上訂位</a>`}</div></div>`).join('');
 {const LW=[[690,900],[1020,1320]],WE=[[690,1320]],ZL=[[660,1560]];
 const SCH=[{wd:LW,we:WE},{wd:LW,we:WE},{wd:ZL,we:ZL},{wd:LW,we:WE}];
 const EN=[{n:'Yiwen Store',h:[['Mon–Fri','11:30–15:00, 17:00–22:00'],['Sat–Sun','11:30–22:00']],p:'Taoyuan Arts Center parking lot'},{n:'Qingpu Store',h:[['Mon–Fri','11:30–15:00, 17:00–22:00'],['Sat–Sun','11:30–22:00']],p:'Paid parking lot next door (not affiliated)'},{n:'Zhongli Store',h:[['Daily','11:00–02:00 (next day)']],p:'Scooters at the door; paid car parks nearby (not affiliated)'},{n:'Kaohsiung Store',h:[['Mon–Fri','11:30–15:00, 17:00–22:00'],['Sat–Sun','11:30–22:00']],p:''}];
